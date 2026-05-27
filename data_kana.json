@@ -1,0 +1,26 @@
+{
+  "hiragana": [
+    {"huruf": "あ", "romaji": "a"}, {"huruf": "い", "romaji": "i"}, {"huruf": "う", "romaji": "u"}, {"huruf": "え", "romaji": "e"}, {"huruf": "お", "romaji": "o"},
+    {"huruf": "か", "romaji": "ka"}, {"huruf": "き", "romaji": "ki"}, {"huruf": "く", "romaji": "ku"}, {"huruf": "け", "romaji": "ke"}, {"huruf": "こ", "romaji": "ko"},
+    {"huruf": "さ", "romaji": "sa"}, {"huruf": "し", "romaji": "shi"}, {"huruf": "す", "romaji": "su"}, {"huruf": "せ", "romaji": "se"}, {"huruf": "そ", "romaji": "so"},
+    {"huruf": "た", "romaji": "ta"}, {"huruf": "ち", "romaji": "chi"}, {"huruf": "つ", "romaji": "tsu"}, {"huruf": "て", "romaji": "te"}, {"huruf": "と", "romaji": "to"},
+    {"huruf": "な", "romaji": "na"}, {"huruf": "に", "romaji": "ni"}, {"huruf": "ぬ", "romaji": "nu"}, {"huruf": "ね", "romaji": "ne"}, {"huruf": "の", "romaji": "no"},
+    {"huruf": "は", "romaji": "ha"}, {"huruf": "ひ", "romaji": "hi"}, {"huruf": "ふ", "romaji": "fu"}, {"huruf": "へ", "romaji": "he"}, {"huruf": "ほ", "romaji": "ho"},
+    {"huruf": "ま", "romaji": "ma"}, {"huruf": "み", "romaji": "mi"}, {"huruf": "む", "romaji": "mu"}, {"huruf": "め", "romaji": "me"}, {"huruf": "も", "romaji": "mo"},
+    {"huruf": "や", "romaji": "ya"}, {"huruf": "ゆ", "romaji": "yu"}, {"huruf": "よ", "romaji": "yo"},
+    {"huruf": "ら", "romaji": "ra"}, {"huruf": "り", "romaji": "ri"}, {"huruf": "る", "romaji": "ru"}, {"huruf": "れ", "romaji": "re"}, {"huruf": "ろ", "romaji": "ro"},
+    {"huruf": "わ", "romaji": "wa"}, {"huruf": "を", "romaji": "wo"}, {"huruf": "ん", "romaji": "n"}
+  ],
+  "katakana": [
+    {"huruf": "ア", "romaji": "a"}, {"huruf": "イ", "romaji": "i"}, {"huruf": "ウ", "romaji": "u"}, {"huruf": "エ", "romaji": "e"}, {"huruf": "オ", "romaji": "o"},
+    {"huruf": "カ", "romaji": "ka"}, {"huruf": "キ", "romaji": "ki"}, {"huruf": "ク", "romaji": "ku"}, {"huruf": "ケ", "romaji": "ke"}, {"huruf": "コ", "romaji": "ko"},
+    {"huruf": "サ", "romaji": "sa"}, {"huruf": "シ", "romaji": "shi"}, {"huruf": "ス", "romaji": "su"}, {"huruf": "セ", "romaji": "se"}, {"huruf": "ソ", "romaji": "so"},
+    {"huruf": "タ", "romaji": "ta"}, {"huruf": "チ", "romaji": "chi"}, {"huruf": "ツ", "romaji": "tsu"}, {"huruf": "テ", "romaji": "te"}, {"huruf": "ト", "romaji": "to"},
+    {"huruf": "ナ", "romaji": "na"}, {"huruf": "ニ", "romaji": "ni"}, {"huruf": "ヌ", "romaji": "nu"}, {"huruf": "ネ", "romaji": "ne"}, {"huruf": "ノ", "romaji": "no"},
+    {"huruf": "ハ", "romaji": "ha"}, {"huruf": "ヒ", "romaji": "hi"}, {"huruf": "フ", "romaji": "fu"}, {"huruf": "ヘ", "romaji": "he"}, {"huruf": "ホ", "romaji": "ho"},
+    {"huruf": "マ", "romaji": "ma"}, {"huruf": "ミ", "romaji": "mi"}, {"huruf": "ム", "romaji": "mu"}, {"huruf": "メ", "romaji": "me"}, {"huruf": "モ", "romaji": "mo"},
+    {"huruf": "ヤ", "romaji": "ya"}, {"huruf": "ユ", "romaji": "yu"}, {"huruf": "ヨ", "romaji": "yo"},
+    {"huruf": "ラ", "romaji": "ra"}, {"huruf": "リ", "romaji": "ri"}, {"huruf": "ル", "romaji": "ru"}, {"huruf": "レ", "romaji": "re"}, {"huruf": "ロ", "romaji": "ro"},
+    {"huruf": "ワ", "romaji": "wa"}, {"huruf": "ヲ", "romaji": "wo"}, {"huruf": "ン", "romaji": "n"}
+  ]
+}
